@@ -269,3 +269,26 @@
 ### ### ## # #endif	//!_WINDOWS
 ### ### ## # 	return TRUE;
 ### ### ## # }
+
+#include "StdAfx.h"
+#include <windows.h>
+#include <windowsx.h>
+#include <stdio.h>
+#include <crtdbg.h>
+#include	"defs.h"
+#include	"gamedefs.h"
+#include	"extern.h"
+#include	"func.h"
+#include	"sefunc.h"
+#include	"sedefs.h"
+#include	"music.h"
+#include	"San3Frm.h"
+#include	"San3View.h"
+#include	"SetupDlg.h"
+
+///////////////////////////////////
+#include <windows.h>
+#include <shlobj.h>
+#pragma comment( lib, "shell32.lib")
+#include <direct.h>
+#include <errno.h>
